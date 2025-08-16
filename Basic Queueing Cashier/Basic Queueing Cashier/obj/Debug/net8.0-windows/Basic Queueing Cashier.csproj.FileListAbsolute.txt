@@ -1,0 +1,17 @@
+C:\Users\Cheska\Source\Repos\Basic Queueing Cashier\Basic Queueing Cashier\bin\Debug\net8.0-windows\Basic Queueing Cashier.exe
+C:\Users\Cheska\Source\Repos\Basic Queueing Cashier\Basic Queueing Cashier\bin\Debug\net8.0-windows\Basic Queueing Cashier.deps.json
+C:\Users\Cheska\Source\Repos\Basic Queueing Cashier\Basic Queueing Cashier\bin\Debug\net8.0-windows\Basic Queueing Cashier.runtimeconfig.json
+C:\Users\Cheska\Source\Repos\Basic Queueing Cashier\Basic Queueing Cashier\bin\Debug\net8.0-windows\Basic Queueing Cashier.dll
+C:\Users\Cheska\Source\Repos\Basic Queueing Cashier\Basic Queueing Cashier\bin\Debug\net8.0-windows\Basic Queueing Cashier.pdb
+C:\Users\Cheska\Source\Repos\Basic Queueing Cashier\Basic Queueing Cashier\obj\Debug\net8.0-windows\Basic_Queueing_Cashier.CashierWindowQueueForm.resources
+C:\Users\Cheska\Source\Repos\Basic Queueing Cashier\Basic Queueing Cashier\obj\Debug\net8.0-windows\Basic_Queueing_Cashier.QueueingForm.resources
+C:\Users\Cheska\Source\Repos\Basic Queueing Cashier\Basic Queueing Cashier\obj\Debug\net8.0-windows\Basic Queueing Cashier.csproj.GenerateResource.cache
+C:\Users\Cheska\Source\Repos\Basic Queueing Cashier\Basic Queueing Cashier\obj\Debug\net8.0-windows\Basic Queueing Cashier.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Cheska\Source\Repos\Basic Queueing Cashier\Basic Queueing Cashier\obj\Debug\net8.0-windows\Basic Queueing Cashier.AssemblyInfoInputs.cache
+C:\Users\Cheska\Source\Repos\Basic Queueing Cashier\Basic Queueing Cashier\obj\Debug\net8.0-windows\Basic Queueing Cashier.AssemblyInfo.cs
+C:\Users\Cheska\Source\Repos\Basic Queueing Cashier\Basic Queueing Cashier\obj\Debug\net8.0-windows\Basic Queueing Cashier.csproj.CoreCompileInputs.cache
+C:\Users\Cheska\Source\Repos\Basic Queueing Cashier\Basic Queueing Cashier\obj\Debug\net8.0-windows\Basic Queueing Cashier.dll
+C:\Users\Cheska\Source\Repos\Basic Queueing Cashier\Basic Queueing Cashier\obj\Debug\net8.0-windows\refint\Basic Queueing Cashier.dll
+C:\Users\Cheska\Source\Repos\Basic Queueing Cashier\Basic Queueing Cashier\obj\Debug\net8.0-windows\Basic Queueing Cashier.pdb
+C:\Users\Cheska\Source\Repos\Basic Queueing Cashier\Basic Queueing Cashier\obj\Debug\net8.0-windows\Basic Queueing Cashier.genruntimeconfig.cache
+C:\Users\Cheska\Source\Repos\Basic Queueing Cashier\Basic Queueing Cashier\obj\Debug\net8.0-windows\ref\Basic Queueing Cashier.dll
